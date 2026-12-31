@@ -8,8 +8,6 @@ import '../skill/skill_screen.dart';
 class DashboardScreen extends StatefulWidget {
   const DashboardScreen({super.key});
 
-
-
   @override
   State<DashboardScreen> createState() => _DashboardScreenState();
 }
@@ -29,10 +27,7 @@ class _DashboardScreenState extends State<DashboardScreen> {
   void initState() {
     super.initState();
     _screens.addAll([
-      HomeScreen(
-
-        onNavigate: _changeIndex,
-      ),
+      HomeScreen(onNavigate: _changeIndex),
       AboutScreen(),
       SkillsScreen(),
       ProjectsScreen(),
